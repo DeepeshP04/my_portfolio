@@ -57,6 +57,15 @@ const Portfolio = () => {
     },
     {
       id: 7,
+      title: "BrightSmile - Dental Clinic",
+      desc: "A responsive dental clinic website.",
+      tech: ["React", "CSS3", "Javascript", "MySQL", "Nodejs"],
+      image: "https://images.unsplash.com/photo-1777331903190-341a3dd0441b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      link: "https://brightsmile-dental-clinic-gold.vercel.app/",
+      github: "https://github.com/DeepeshP04/brightsmile_dental_clinic"
+    },
+    {
+      id: 8,
       title: "Ryde - Cab Booking",
       desc: "Book Rides with ease.",
       tech: ["JavaScript", "Vue.js", "CSS3", "MySQL", "Node.js"],
@@ -65,7 +74,7 @@ const Portfolio = () => {
       github: ""
     },
     {
-      id: 8,
+      id: 9,
       title: "Aster Café",
       desc: "A responsive cafe website frontend.",
       tech: ["React", "CSS3", "Javascript"],
